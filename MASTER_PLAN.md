@@ -90,7 +90,7 @@ However, developing and testing geolocation features is notoriously frustrating:
 ## 4. Repository & Directory Structure
 
 ```
-B:\workgit\geogate\
+geogate/
 ├── cmd\
 │   └── geogate\
 │       └── main.go                 # Gateway daemon entrypoint, CLI commands (`serve`, `lookup`)
