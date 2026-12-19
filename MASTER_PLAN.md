@@ -187,7 +187,7 @@ geogate/
 ### Phase 1: In-Memory MMDB Trie Engine & Lookups
 - [x] Initialized Git repository and created public GitHub repository (`alexandrmotologa/geogate`).
 - [x] Coupled repository description with 14 targeted topics across four dimensions.
-- [x] Completed portfolio Phase 1 registration in `mtlg-site` and `mtlglabs-space`.
+- [x] Completed portfolio registration.
 - [x] Initialize Go 1.23+ module `github.com/alexandrmotologa/geogate`.
 - [x] Implement data models (`internal/geoip/models.go`) covering Country, City, Coordinates, Timezone, EU status, and ASN.
 - [x] Implement synthetic IP generator (`internal/geoip/synthesizer.go`) for all ISO 3166-1 alpha-2 countries and territories.
